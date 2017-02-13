@@ -8,7 +8,7 @@ Welcome to the Tetrun wiki!
 
 # Platform
 
-# Gameplay
+# [Gameplay](https://github.com/emdwoo/Tetrun/wiki/Gameplay)
 
 # Characters
 
