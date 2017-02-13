@@ -2,7 +2,7 @@ Welcome to the Tetrun wiki!
 
 # [Design History](https://github.com/emdwoo/Tetrun/wiki/Design-History)
 
-# Overview and Vision Statement
+# [Overview and Vision Statement] (https://github.com/emdwoo/Tetrun/wiki/Overview-and-Vision-Statement)
 
 # [Audience](https://github.com/emdwoo/Tetrun/wiki/Audience)
 
