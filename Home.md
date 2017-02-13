@@ -1,6 +1,6 @@
 Welcome to the Tetrun wiki!
 
-# Design History
+# [Design History](https://github.com/emdwoo/Tetrun/wiki/Design-History)
 
 # Overview and Vision Statement
 
