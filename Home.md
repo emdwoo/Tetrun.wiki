@@ -15,3 +15,5 @@ Welcome to the Tetrun wiki!
 # Story
 
 # Media List
+
+# Technical Details
