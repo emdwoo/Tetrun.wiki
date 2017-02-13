@@ -4,7 +4,7 @@ Welcome to the Tetrun wiki!
 
 # Overview and Vision Statement
 
-# Audience
+# [Audience](https://github.com/emdwoo/Tetrun/wiki/Audience)
 
 # Platform
 
