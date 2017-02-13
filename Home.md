@@ -12,7 +12,7 @@ Welcome to the Tetrun wiki!
 
 # [Characters](https://github.com/emdwoo/Tetrun/wiki/Characters)
 
-# Story
+# [Story](https://github.com/emdwoo/Tetrun/wiki/Story)
 
 # Media List
 
