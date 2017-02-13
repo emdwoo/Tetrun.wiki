@@ -10,7 +10,7 @@ Welcome to the Tetrun wiki!
 
 # [Gameplay](https://github.com/emdwoo/Tetrun/wiki/Gameplay)
 
-# Characters
+# [Characters](https://github.com/emdwoo/Tetrun/wiki/Characters)
 
 # Story
 
