@@ -1,4 +1,4 @@
 # Design History
 
 ## Version 1.0 
-* Initial Pages
+* Initial pages of first iteration of Tetrun. 
