@@ -14,6 +14,7 @@
    - Total score
    - Record the time the level was completed
    - Number of lines cleared 
+
 ##Environment
 * Background images of Tetris factory that indicates different levels. (Storage Room, Assembly Room, Office Room, etc.)
 * 7 Tetris pieces - 4 square blocks that form the letters I, O, T, S, Z, J, and L.
