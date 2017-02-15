@@ -1,1 +1,1 @@
-Tetrun is a game that can be enjoyable for a wide range of people. The recommended age for this is 6 or older.
+Tetrun is a game that can be appealing to a wide range of people, especially to those who enjoy playing the class Tetris game. The recommended age for this is 6 or older.
