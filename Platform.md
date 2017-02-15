@@ -1,1 +1,1 @@
-Lorem ipsum
+Tetrun can be played on any personal computer that uses a standard keyboard. 
