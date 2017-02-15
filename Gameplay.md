@@ -1,3 +1,6 @@
+# Overview Description
+Tetrun is a twist on classic Tetris. Like Tetris, the player will be able to move Tetris blocks around and clear full lines of blocks. Tetrun then adds a new game mechanic of a controllable Tetrun character that must be navigated through levels. By adding this character in, the focus is taken away from clearing lines of blocks, to aiding the character up the blocks to a door that will access the next level. 
+
 # Controls
 
 ## Interface
