@@ -9,7 +9,7 @@
    - A gridded section that is about 10-16 units wide and the height is twice the width. This is where the Tetris pieces are laid out.
    - A side bar that randomly chooses and stores the Tetris pieces that the player will use. The next piece will be highlighted on the top of the stack.
    - A pause button that gives the player options to resume or quit the game.
-   - A "Level" section that tells the player the numbrt level they are on
+   - A "Level" area that records a number and tells the player the level he/she is on.
 * A score graph (optional)
    - Total score
    - Record the time the level was completed
@@ -26,7 +26,7 @@ There is only one character in the game who is a 2-cubed defected Tetris piece.
 ##Animation
 * Main character jumping and running
 * Main character exiting the door
-* Main character getting crush by a piece (when player losed)
+* Main character getting crush by a piece (when player loses)
 * Main character getting grabbed by a worker to bring it back to defect bin (when player loses)
 
 ##Music and Sound Effects
