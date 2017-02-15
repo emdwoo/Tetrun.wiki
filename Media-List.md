@@ -5,12 +5,14 @@
    - A button that links to the control instructions
    - A button that has different sizes of window (optional)
    - A quit button
-* Game play interface
+
+* Game play interface:
    - A gridded section that is about 10-16 units wide and the height is twice the width. This is where the Tetris pieces are laid out.
    - A side bar that randomly chooses and stores the Tetris pieces that the player will use. The next piece will be highlighted on the top of the stack.
    - A pause button that gives the player options to resume or quit the game.
-   - A "Level" area that records a number and tells the player the level he/she is on.
-* A score graph (optional)
+   - An area that records the current score and level number.
+
+* A score graph when the player loses or finishes the game:
    - Total score
    - Record the time the level was completed
    - Number of lines cleared 
@@ -21,7 +23,7 @@
 * Door Exit
 
 ##Characters
-There is only one character in the game who is a 2-cubed defected Tetris piece.
+Our character is a 2-cubed defected Tetris piece. 
 
 ##Animation
 * Main character jumping and running
