@@ -5,7 +5,7 @@ Tetrun is a twist on classic Tetris. Like Tetris, the player will be able to mov
 
 ## Interface
 ### Game Screen Layout
-If not playing a transition animation, the game will always display the same screen. The screen will mostly be filled with the Tetris gamespace on the left. On the right, there will be a sidebar. The sidebar will display the player's current score, the next Tetris block to be dropped, and a "Pause" button.
+If not playing a transition animation, the game will always display the same screen. The screen will mostly be filled with the gridded Tetris gamespace on the left. On the right, there will be a sidebar. The sidebar will display the player's current score, the next Tetris block to be dropped, and a "Pause" button.
 ### Pause Menu
 The player may pause the game by clicking the "Pause" button in the sidebar. This will lead to an overlaying pause menu. From this pause menu, the player may quit the game or resume.
 
