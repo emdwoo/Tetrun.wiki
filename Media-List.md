@@ -1,20 +1,19 @@
 ##Naming Convention
-1. Write main title and then include the a name that relates to the function of the file.
-2. Use underscores instead of spaces. No Camelcase.
-3. If there are multiple versions of the same kind of file (such as the same kind of function) put a number at the end.
+* Each assets needed for the project will be separated into file folders (that is stored in one main folder). 
+* To avoid confusion, each member will be assigned a certain file folder where they can work on their assigned task.
 
 ##Interface Assets
-* A main menu that contains: (main_menu)
+* A main menu that contains: 
    + Title of the game 
    + A button that links to the game 
    + A button that links to the control instructions 
    + A button that has different sizes of window (optional)
    + A quit button
 
-* Game play interface: (game_play)
+* Game play interface: 
    + A gridded section that is about 10-16 units wide and the height is twice the width. This is where the Tetris pieces are laid out.
    + A side bar that randomly chooses and stores the Tetris pieces that the player will use. The next piece will be highlighted on the top of the stack.
-   + A pause button that gives the player options to resume or quit the game.
+   + A pause button that gives the player options to resume or quit the game. (Pause Menu)
    + An area that records the current score and level number.
 
 * A score board when the player loses or finishes the game: (score_board)
@@ -27,7 +26,7 @@
 * 7 Tetris pieces - 4 square blocks that form the letters I, O, T, S, Z, J, and L.
 * Door Exit
 
-##Characters (tetra)
+##Characters 
 Our character is a 2-cubed defected Tetris piece. 
 
 ##Animation 
