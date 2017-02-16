@@ -15,5 +15,3 @@ Welcome to the Tetrun wiki!
 # [Story](https://github.com/emdwoo/Tetrun/wiki/Story)
 
 # [Media List](https://github.com/emdwoo/Tetrun/wiki/Media-List)
-
-# [Technical Details](https://github.com/emdwoo/Tetrun/wiki/Technical-Details)
