@@ -9,6 +9,7 @@ Tetra is a two-block Tetris piece that will be colored with two tones. Tetra wil
 Tetra will put on different facial expressions depending on the state of the game.
 * Tetra will have a default sad expression throughout the game.
 * Tetra will have a happy expression when it reaches the door, thereby completing the level.
+
 ## Movement
 Tetra will be able to move to the right and left, and jump on the Tetris pieces.
 * Tetra will not be able to move to the right or left if a block or the wall is in its way.
