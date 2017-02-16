@@ -1,6 +1,6 @@
 ##Naming Convention
 * Each assets needed for the project will be separated into file folders (that is stored in one main folder). 
-* To avoid confusion, each member will be assigned a certain file folder where they can work on their assigned task.
+* To avoid confusion, each member will be assigned a certain file folder where they can work on their assigned asset.
 
 ##Interface Assets
 * A main menu that contains: 
