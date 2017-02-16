@@ -16,7 +16,7 @@
    + A pause button that gives the player options to resume or quit the game. (Pause Menu)
    + An area that records the current score and level number.
 
-* A score board when the player loses or finishes the game: (score_board)
+* A score board when the player loses or finishes the game: 
    + Total score
    + Record the time the level was completed
    + Number of lines cleared 
@@ -27,7 +27,7 @@
 * Door Exit
 
 ##Characters 
-Our character is a 2-cubed defected Tetris piece. 
+Tetra - a 2-cubed defected Tetris piece.  
 
 ##Animation 
 * Main character jumping and running
@@ -40,3 +40,5 @@ Our character is a 2-cubed defected Tetris piece.
 * Drop sound (placing the Tetris piece)
 * Either a swift sound that indicates you either rotated the piece or moved it.
 * Background music (could be the classic Tetris game)
+* Picking up and throwing sound (when Tetra is picked up and thrown into defect bin)
+* Crushing sound (when Tetra gets crushed by a piece)
