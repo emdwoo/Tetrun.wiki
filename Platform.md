@@ -1,1 +1,1 @@
-Tetrun can be played on any personal computer that uses a standard keyboard. The keyboard controls needed for this game are the spacebar, up arrow, down arrow, right arrow, left arrow, 'w', 'a', 's', and 'd'.
+Tetrun can be played on any personal computer that uses a standard keyboard. We chose this platforms because many different keys are needed for the player to control both the character and the falling blocks in the game. The keyboard controls needed for this game are the spacebar, up arrow, down arrow, right arrow, left arrow, 'w', 'a', 's', and 'd'.
